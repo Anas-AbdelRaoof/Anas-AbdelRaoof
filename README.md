@@ -7,7 +7,7 @@
 * **Git and GitHub**
 * **Google AI Studio, Dify, and v0**
 ## Skills
-* **Data Analysis (CSV, TXT, Excel) & Data Visualiztion**
+* **Data Analysis (CSV, TXT, Excel) & Data Visualization**
 * **AI Engineering Fundamentals: Vector Embedding, Tokenization and Token Vocabulary, MoE, RMSNorm and LayerNorm**
 * **Data Cleaning**
 * **RAG (using Dify)**
