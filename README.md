@@ -14,7 +14,7 @@
 * ## Projects
 | Project | What It Does | Status |
 |---------|--------------|--------|
-| **[Biosol MVP Repo](https://github.com/Anas-AbdelRaoof/biosol-mvp)** | **Biosol MVP, available now.** | **Active** |
+| **[Biosol MVP Repo](https://github.com/Anas-AbdelRaoof/biosol-mvp) - [Biosol MVP App](https://biosol-mvp-m4bs.vercel.app/)** | **Biosol MVP, available now.** | **Active** |
 | **[Biosol prototype (mockups)](https://biosol-psi.vercel.app/)** | **Biosol prototype (mockups) for UI/UX, analyze your genetic data in hours instead of weeks, you can see it down...** | **Completed** |
 | **[Mean-Variance-Standard Deviation Calculator](https://github.com/Anas-AbdelRaoof/boilerplate-mean-variance-standard-deviation-calculator), [Demographic Data Analyzer](https://github.com/Anas-AbdelRaoof/boilerplate-demographic-data-analyzer), [Medical Data Visualizer](https://github.com/Anas-AbdelRaoof/boilerplate-medical-data-visualizer), [Page View Time Series Visualizer](https://github.com/Anas-AbdelRaoof/boilerplate-page-view-time-series-visualizer), [Sea Level Predictor](https://github.com/Anas-AbdelRaoof/boilerplate-sea-level-predictor)** | **The 5 final projects of Data Analysis with Python Certification from freeCodeCamp using NumPy, Pandas, Matplotlib, Seaborn, and SciPy.** | **Completed** |
 | **[NoSyn](https://github.com/Anas-AbdelRaoof/NoSyn)** | **Convert your pseudocode to actual programming languages with AI.** | **Archived** |
