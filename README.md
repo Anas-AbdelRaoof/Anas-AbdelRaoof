@@ -1,5 +1,5 @@
 # Anas-Abdelraouf
-**Data Analyst | AI Engineering Learner and Developer | Founding [Biosol](https://biosol-mvp-m4bs.vercel.app/)**
+**Data Analyst | AI Engineering Learner and Developer | Founding [Biosol](biosol-mvp.vercel.app)**
 ## Tools
 * **Python with NumPy, Pandas, Matplotlib, Seaborn, and Streamlit** 
 * **SQL with SQLite**
@@ -22,6 +22,6 @@
 * **Participating in [NASA Space Apps Challenge 2026](https://www.spaceappschallenge.org/)**
 * **Applying to Y Combinator with Biosol**
 ## Current
-### [Biosol](https://biosol-mvp-m4bs.vercel.app/)
+### [Biosol](biosol-mvp.vercel.app)
 #### **Working on Biosol, Biosol is a drag-and-drop tool for biologists to analyze their genetic data in hours instead of weeks, instead of calling statisticians or learning programming that take weeks and a lot of money. The [MVP](https://biosol-mvp-m4bs.vercel.app/) is available now.**
 ##### **Contact: anas.abdelraoof.ar@gmail.com**
